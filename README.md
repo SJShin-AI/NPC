@@ -3,7 +3,7 @@
 Official PyTorch implementation of
 [**"From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model"**](https://arxiv.org/abs/2205.00690) (ICML 2022) by
 [HeeSun Bae*](https://sites.google.com/view/baeheesun),
-[Seungjae Shin*](https://sites.google.com/view/seungjae-shin),
+[Seungjae Shin*](https://sjshin-ai.github.io/),
 [Byeonghu Na](https://wp03052.github.io/),
 [JoonHo Jang](https://scholar.google.com/citations?user=oYbKry4AAAAJ&hl=ko&oi=ao),
 [Kyungwoo Song](https://mlai.uos.ac.kr/),
